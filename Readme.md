@@ -87,3 +87,7 @@ display notification "Test" with title "Script Editor"
 
 - Turn off **Focus** / **Do Not Disturb**.
 - Active Focus modes can hide banners even when commands succeed.
+
+## License
+
+MIT License. Copyright (c) 2026 Esteban Díaz. See [LICENSE](LICENSE).
